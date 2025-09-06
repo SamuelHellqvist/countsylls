@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div
+      style="
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+        height: 100vh;
+      "
+    >
+      <div class="container" id="left">
+        <input
+          type="text"
+          id="entry1"
+          oninput="analyzeTxt('1')"
+          placeholder="enter bar here"
+        />
+         <div style="display: flex; align-items: center;">
+            <p>Counted syllables:</p>
+            <p id="output1">0</p>
+        </div>
+      </div>
+
+      <div class="container" id="right">
+        <input
+          type="text"
+          id="entry2"
+          oninput="analyzeTxt('2')"
+          placeholder="enter bar here"
+        />
+        <div style="display: flex; align-items: center;">
+            <p>Counted syllables:</p>
+            <p id="output2">0</p>
+        </div>
+        </div>
+        
+      </div>
+
+      <div id="checker">
+        <p>Matching amount?</p>
+        <div id="light">yes</div>
+      </div>
+    </div>
+    <head>
+      Syllable counter
+    </head>
+  </body>
+</html>
